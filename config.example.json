@@ -1,0 +1,14 @@
+{
+  "hotkey": "f9",
+  "model": "small",
+  "language": "de",
+  "auto_paste": false,
+  "ai_correction": false,
+  "openrouter_key": "",
+  "openrouter_model": "google/gemini-2.5-flash-lite",
+  "voice_commands": {
+    "neuer absatz": "enter",
+    "löschen": "ctrl+backspace",
+    "fertig": "enter"
+  }
+}
